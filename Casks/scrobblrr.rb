@@ -1,6 +1,6 @@
 cask "scrobblrr" do
-  version "1.1"
-  sha256 "19768137bf4d8ba3ca9dea9e4a9f5128d36853f2449a74ac43f74bce9be72506"
+  version "1.2.2"
+  sha256 "25e041e837a424902328794136ca5ea769d22f1e5aadb55a64b4733062500b52"
 
   url "https://github.com/lyricalsoul/Scrobblrr/releases/download/#{version}/Scrobblrr.zip"
   name "Scrobblrr"
